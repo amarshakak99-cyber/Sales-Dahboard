@@ -1,0 +1,28 @@
+================================================================================
+PROFESSIONAL SALES DASHBOARD SUMMARY
+Generated on: 2026-05-13 06:53:09
+================================================================================
+
+DATA OVERVIEW
+----------------------------------------
+Total Records: 135,824
+Date Range: 2012-01-02 00:00:00 to 2026-03-31 00:00:00
+Unique States: 14
+Unique Customers: 1560
+
+PERFORMANCE METRICS
+----------------------------------------
+Total Sales Current: 4149
+Total Sales Last: 11896
+Q1 Growth: 177.71084337349396
+Q2 Growth: -100.0
+Q3 Growth: -100.0
+Q4 Growth: -100.0
+Month Growth: -100.0
+Top State: River Nile State
+Top Customer: CD00242
+Avg Price Sdg: 0
+Price Trend: stable
+Achievement Rate: 0
+Overall Growth: -65.12273032952253
+Top State Value: 20095
